@@ -45,7 +45,7 @@
     "style-loader": "0.13.1",
     "uglify-js": "mishoo/UglifyJS2#3ee46e91e802fb8bf20656bce115375c5f624052",
     "url-loader": "0.5.7",
-    "uuid": "3.0.1",
+    "uuid": "14.0.0",
     "webpack": "1.14.0",
     "webpack-target-electron-renderer": "0.4.0"
   },
